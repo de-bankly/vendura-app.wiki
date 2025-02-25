@@ -10,9 +10,7 @@ BankLy X ist eine moderne Web-Anwendung, die mit React und Material UI entwickel
 
 ## Schnellzugriff
 
-- [Projektübersicht](./Projektübersicht) - Detaillierte Beschreibung und Roadmap
-- [Technischer Stack](./Technischer-Stack) - Verwendete Technologien (React 19, Material UI 6, Vite 6, etc.)
-- [Installation & Setup](./Installation-Setup) - Anleitung zum lokalen Einrichten der Entwicklungsumgebung
+- [Projektübersicht](./Projektübersicht) - Detaillierte Beschreibung
 - [Entwicklungsrichtlinien](./Entwicklungsrichtlinien) - Coding Standards und Best Practices
 - [Workflow & Prozesse](./Workflow-Prozesse) - Git-Workflow und Branch-Strategie
 
