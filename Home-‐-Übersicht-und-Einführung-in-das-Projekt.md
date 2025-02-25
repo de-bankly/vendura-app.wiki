@@ -39,13 +39,11 @@ npm install
 npm run dev
 ```
 
-Weitere Details finden Sie auf der [Installation & Setup](./Installation-Setup) Seite.
-
 ## Aktuelle Meilensteine
 
 _folgt_
 
-Eine ausführliche Roadmap finden Sie auf der [Projektübersicht](./Projektübersicht) Seite.
+Eine ausführliche Roadmap finden Sie auf dem Miro Board.
 
 ## Kontakt
 
