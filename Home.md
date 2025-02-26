@@ -1,10 +1,10 @@
-# Willkommen zum BankLy X Wiki
+# Willkommen zum Vendura Wiki
 
 ![BankLy Logo](https://avatars.githubusercontent.com/u/200740374?s=200&v=4)
 
-## Über BankLy X
+## Über Vendura
 
-BankLy X ist eine moderne Web-Anwendung, die mit React und Material UI entwickelt wird. Unser Ziel ist es, eine intuitive und leistungsstarke Banking-Plattform zu schaffen, die höchsten Ansprüchen an Benutzerfreundlichkeit, Sicherheit und Performance gerecht wird.
+Vendura ist eine moderne Web-Anwendung, die mit React und Material UI entwickelt wird. Unser Ziel ist es, eine intuitive und leistungsstarke Banking-Plattform zu schaffen, die höchsten Ansprüchen an Benutzerfreundlichkeit, Sicherheit und Performance gerecht wird.
 
 > ⚠️ **HINWEIS: Dieses Projekt befindet sich derzeit in der frühen Entwicklungsphase** ⚠️
 
