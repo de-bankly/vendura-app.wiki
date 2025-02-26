@@ -1,6 +1,6 @@
 # Willkommen zum BankLy X Wiki
 
-![BankLy X Logo](Placeholder-für-Logo)
+![BankLy Logo](https://avatars.githubusercontent.com/u/200740374?s=200&v=4)
 
 ## Über BankLy X
 
